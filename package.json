@@ -1,0 +1,9 @@
+{
+  "name": "lecture-to-study-pdf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"start":"node server.js","dev":"node --watch server.js","test":"node --test"},
+  "dependencies": {"express":"^4.21.2","helmet":"^8.0.0","pdfkit":"^0.15.0","zod":"^3.24.1"}
+}
+
