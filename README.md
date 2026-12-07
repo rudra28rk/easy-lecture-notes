@@ -2,11 +2,12 @@
 
 Generate detailed, timestamped study PDFs from permitted public YouTube lectures. The app preserves accessible transcript content, samples lecture visuals, runs OCR when available, highlights study signals, and produces a readable PDF with progress and download status.
 
-## Website
+## Project links
 
-Local demo: http://localhost:8110
+- Public repository: https://github.com/rudra28rk/easy-lecture-notes
+- Local demo: http://localhost:8110
 
-The local URL works only on the computer running the server. Deploy the included Dockerfile to create a public website.
+The local demo works only on the computer running the server. A public student-facing website requires deploying the Docker container to an HTTPS host; this README does not pretend that localhost is public.
 
 ## Features
 
